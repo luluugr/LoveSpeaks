@@ -79,13 +79,13 @@ Los monitores de luces tradicionales no atienden dos problemas que viven los pad
 
 ## Funcionalidades
 
-- 🎧 **Detección de llanto 24/7**, incluso en segundo plano y durante llamadas entrantes.
-- 📳 **Alerta háptica continua** (CoreHaptics) que persiste hasta que el cuidador la reconoce manualmente.
-- 🔔 **Notificaciones críticas** cuando se detecta llanto con la app en segundo plano.
-- ❤️ **Monitoreo de bienestar** del cuidador sin que tenga que pedirlo.
-- 🫁 **Respiración guiada** cuando el cuidador está tenso y el bebé tranquilo.
-- 📝 **Resúmenes inteligentes del día** narrados en lenguaje humano.
-- 👁️ **Interfaz 100 % visual y accesible**, sin dependencia del audio.
+- **Detección de llanto 24/7**, incluso en segundo plano y durante llamadas entrantes.
+- **Alerta háptica continua** (CoreHaptics) que persiste hasta que el cuidador la reconoce manualmente.
+- **Notificaciones críticas** cuando se detecta llanto con la app en segundo plano.
+- **Monitoreo de bienestar** del cuidador sin que tenga que pedirlo.
+- **Respiración guiada** cuando el cuidador está tenso y el bebé tranquilo.
+- **Resúmenes inteligentes del día** narrados en lenguaje humano.
+- **Interfaz 100 % visual y accesible**, sin dependencia del audio.
 
 ## Pantallas
 
@@ -254,6 +254,5 @@ Avance aproximado: **~92 %**
 <div align="center">
 <br/>
 
-Hecho con 💛 en la UDLAP · Abril 2026
 
 </div>
